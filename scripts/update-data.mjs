@@ -33,6 +33,10 @@ export function normalize(item, il, ilce) {
   };
 }
 
+// CollectAPI saniyede 1 istekle sınırlı; istekler arasında bekle.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const GAP_MS = 1200;
+
 async function fetchDistrict(key, il, ilce) {
   const url = `${API_BASE}/health/dutyPharmacy?ilce=${encodeURIComponent(ilce)}&il=${encodeURIComponent(il)}`;
   let lastErr;
@@ -41,13 +45,14 @@ async function fetchDistrict(key, il, ilce) {
       const res = await fetch(url, {
         headers: { 'content-type': 'application/json', authorization: `apikey ${key}` },
       });
+      if (res.status === 429) { await sleep(1500); throw new Error('HTTP 429 (istek sınırı)'); }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const body = await res.json();
       if (!body.success || !Array.isArray(body.result)) throw new Error('beklenmeyen yanıt biçimi');
       return body.result.map((r) => normalize(r, il, ilce)).filter((p) => p.name);
     } catch (e) {
       lastErr = e;
-      await new Promise((r) => setTimeout(r, 500 * attempt));
+      await sleep(1000 * attempt);
     }
   }
   throw new Error(`${il}/${ilce}: ${lastErr.message}`);
@@ -62,6 +67,7 @@ async function probe(key) {
     { il: 'ankara' },
   ];
   for (const t of tests) {
+    await sleep(GAP_MS);
     const qs = new URLSearchParams(t).toString();
     const res = await fetch(`${API_BASE}/health/dutyPharmacy?${qs}`, {
       headers: { 'content-type': 'application/json', authorization: `apikey ${key}` },
@@ -84,6 +90,7 @@ async function main() {
       const rows = await fetchDistrict(key, il, ilce);
       console.log(`${il}/${ilce}: ${rows.length} eczane`);
       all.push(...rows);
+      await sleep(GAP_MS);
     } catch (e) {
       errors.push(e.message);
     }
