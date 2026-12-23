@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '10 6 * * *'   # her gün 09:10 (TSİ); nöbetler genelde 09:00'da değişir
   workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Tanı modu: API yanıtlarını yazdır, dosyaya yazma'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -19,7 +24,7 @@ jobs:
       - name: Veriyi çek
         env:
           COLLECTAPI_KEY: ${{ secrets.COLLECTAPI_KEY }}
-        run: node scripts/update-data.mjs
+        run: node scripts/update-data.mjs ${{ inputs.probe && '--probe' || '' }}
       - name: Değişiklik varsa kaydet
         run: |
           git config user.name "github-actions[bot]"

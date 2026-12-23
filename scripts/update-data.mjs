@@ -53,9 +53,28 @@ async function fetchDistrict(key, il, ilce) {
   throw new Error(`${il}/${ilce}: ${lastErr.message}`);
 }
 
+// Tanı modu: farklı istek biçimlerini dener, ham yanıtın başını yazdırır (anahtar yazdırılmaz).
+async function probe(key) {
+  const tests = [
+    { il: 'Ankara', ilce: 'Çankaya' },
+    { il: 'ankara', ilce: 'cankaya' },
+    { il: 'Ankara' },
+    { il: 'ankara' },
+  ];
+  for (const t of tests) {
+    const qs = new URLSearchParams(t).toString();
+    const res = await fetch(`${API_BASE}/health/dutyPharmacy?${qs}`, {
+      headers: { 'content-type': 'application/json', authorization: `apikey ${key}` },
+    });
+    const text = await res.text();
+    console.log(`\n### ?${qs} -> HTTP ${res.status}\n${text.slice(0, 700)}`);
+  }
+}
+
 async function main() {
   const key = process.env.COLLECTAPI_KEY;
   if (!key) throw new Error('COLLECTAPI_KEY ortam değişkeni tanımlı değil.');
+  if (process.argv.includes('--probe')) return probe(key);
   const targets = JSON.parse(await readFile(TARGETS, 'utf8'));
 
   const all = [];
