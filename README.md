@@ -11,8 +11,16 @@ Derleme adımı yok: `index.html`, `style.css`, `app.js` ve `data/pharmacies.jso
 python3 -m http.server 8000   # sonra http://localhost:8000
 ```
 
-Tarayıcı konum izni yalnızca `https://` veya `localhost` üzerinde çalışır; yayına alırken HTTPS kullanın
-(GitHub Pages, Netlify, Cloudflare Pages vb.).
+Tarayıcı konum izni yalnızca `https://` veya `localhost` üzerinde çalışır.
+
+## GitHub Pages ile yayınlama
+
+1. Değişiklikleri `main` dalına alın (iş akışları yalnızca varsayılan daldan çalışır).
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions** seçin.
+3. `GitHub Pages'e yayınla` iş akışı `main`’e her push’ta ve her veri güncellemesinden sonra siteyi yeniler
+   (Actions sekmesinden **Run workflow** ile elle de başlatılabilir). Adres: `https://<kullanıcı>.github.io/nobetcimeczane/`
+
+> Özel (private) depolarda Pages yalnızca ücretli GitHub planlarında (Pro/Team/Enterprise) kullanılabilir.
 
 ## Gerçek veri
 
