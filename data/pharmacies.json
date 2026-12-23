@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "source": "sample",
+    "updated": "2026-12-23T06:10:00.000Z",
+    "note": "Sahte örnek veri. Gerçek eczane değildir."
+  },
+  "pharmacies": [
+    { "name": "ÖRNEK ECZANESİ 1", "il": "Ankara", "ilce": "Çankaya", "address": "Örnek Sok. No:1 (sahte adres)", "phone": "0312 000 00 01", "lat": 39.9208, "lon": 32.8541 },
+    { "name": "ÖRNEK ECZANESİ 2", "il": "Ankara", "ilce": "Çankaya", "address": "Örnek Cad. No:2 (sahte adres)", "phone": "0312 000 00 02", "lat": 39.9334, "lon": 32.8597 },
+    { "name": "ÖRNEK ECZANESİ 3", "il": "Ankara", "ilce": "Keçiören", "address": "Örnek Bulvarı No:3 (sahte adres)", "phone": "0312 000 00 03", "lat": 39.9980, "lon": 32.8640 },
+    { "name": "ÖRNEK ECZANESİ 4 (koordinatsız)", "il": "Ankara", "ilce": "Mamak", "address": "Örnek Mah. Deneme Sok. No:4 (sahte adres)", "phone": "0312 000 00 04", "lat": null, "lon": null },
+    { "name": "ÖRNEK ECZANESİ 5", "il": "İstanbul", "ilce": "Kadıköy", "address": "Örnek Sok. No:5 (sahte adres)", "phone": "0216 000 00 05", "lat": 40.9903, "lon": 29.0290 },
+    { "name": "ÖRNEK ECZANESİ 6", "il": "İstanbul", "ilce": "Beşiktaş", "address": "Örnek Cad. No:6 (sahte adres)", "phone": "", "lat": 41.0422, "lon": 29.0094 }
+  ]
+}
