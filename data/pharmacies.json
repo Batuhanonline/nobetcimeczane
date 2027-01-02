@@ -1,260 +1,206 @@
 {
   "meta": {
     "source": "collectapi",
-    "updated": "2027-01-01T14:51:55.545Z"
+    "updated": "2027-01-02T13:29:50.606Z"
   },
   "pharmacies": [
     {
-      "name": "ANGORA BULVAR ECZANESİ",
+      "name": "ADİL ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "MUTLUKENT MAHALLESİ, ANGORA BULVARI NO:29/C BEYSUKENT / ÇANKAYA / ANKARA",
-      "phone": "03124891020",
-      "lat": 39.8831024169922,
-      "lon": 32.7137451171875
+      "address": "HARBİYE MAHALLESİ, HÜRRİYET CADDESİ, NO:67/17-C DİKMEN ÇANKAYA / ANKARA",
+      "phone": "03124806889",
+      "lat": 39.8861846923828,
+      "lon": 32.839168548584
     },
     {
-      "name": "BOTANİK ECZANESİ",
+      "name": "ALTINIŞIK ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "ORAN MAH. FERİT RECAİ ERTUĞRUL2/F",
-      "phone": "03124915055",
-      "lat": 39.8474884033203,
-      "lon": 32.828483581543
+      "address": "ANGORA EVLERİ MAHALLESİ, SİTE İÇİ-DORA İŞ MERKEZİ DENİZKIZI CADDESİ, NO:2/5 BEYSUKENT ÇANKAYA / ANKARA",
+      "phone": "03122253828",
+      "lat": 39.8789978027344,
+      "lon": 32.7194366455078
     },
     {
-      "name": "BÜLTEN ECZANESİ",
+      "name": "BENSU ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "3158. CADDE NO:32C/15 DORLİN SİTESİ YAŞAMKENT ÇANKAYA / ANKARA",
-      "phone": "03124266547",
-      "lat": 39.8565444946289,
-      "lon": 32.6515083312988
+      "address": "MÜRSEL ULUÇ MAHALLESİ, 970 SOKAK, NO:3/B ILKER DİKMEN ÇANKAYA / ANKARA",
+      "phone": "03124911002",
+      "lat": 39.8576240539551,
+      "lon": 32.8302192687988
     },
     {
-      "name": "CİHAN ECZANESİ",
+      "name": "BULVAR ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "UMUT MAH. SEMBOL CAD. NO:42/B",
-      "phone": "03124468114",
-      "lat": 39.9110832214355,
-      "lon": 32.8708801269531
+      "address": "YILDIZEVLER MAHALLESİ, ŞEHİT MUSTAFA DOĞAN CADDESİ, 719 SOKAK, NO:1/A ÇANKAYA / ANKARA",
+      "phone": "03126667313",
+      "lat": 39.8747444152832,
+      "lon": 32.8570213317871
     },
     {
-      "name": "FLORA ECZANESİ",
+      "name": "ÇANKAYA ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "ÖNCEBECİ MAH. KİBRİS CAD. UMUT SOK. NO:11/A",
-      "phone": "03124300161",
-      "lat": 39.9256057739258,
-      "lon": 32.864673614502
+      "address": "AYRANCI MAHALLESİ, HOŞDERE CADDESİ, NO:47/A ÇANKAYA / ANKARA",
+      "phone": "03124729709",
+      "lat": 39.8991203308105,
+      "lon": 32.8491058349609
     },
     {
-      "name": "GÜN ECZANESİ",
+      "name": "DEFNE NİL ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "CEVİZLİDERE MAHALLESİ, 1283 SOKAK NO:6/A BALGAT / ÇANKAYA / ANKARA",
-      "phone": "03124727778",
-      "lat": 39.8850250244141,
-      "lon": 32.8198051452637
+      "address": "YAŞAMKENT MAHALLESİ, 3250. CADDESİ, ANKAMODERN C BLOK NO:20/13 ÇAYYOLU ÇANKAYA / ANKARA",
+      "phone": "03122412848",
+      "lat": 39.8645668029785,
+      "lon": 32.6379470825195
     },
     {
-      "name": "İLAÇ ECZANESİ",
+      "name": "KADIOĞLU ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "KAVAKLIDERE MAHALLESİ, ŞİMŞEK SOKAK, NO:30/A-B ÇANKAYA / ANKARA",
-      "phone": "03124840042",
-      "lat": 39.9039154052734,
-      "lon": 32.8537292480469
+      "address": "TAŞKENT CADDESİ, (1 CADDESİ) NO:57/C BAHÇELİEVLER / ÇANKAYA / ANKARA",
+      "phone": "03122127877",
+      "lat": 39.9267272949219,
+      "lon": 32.8295021057129
     },
     {
-      "name": "LEMAN ECZANESİ",
+      "name": "MİTHATPAŞA PLUS ECZANESİ",
       "il": "Ankara",
       "ilce": "ÇANKAYA",
-      "address": "KAZAKİSTAN CADDESİ, 4. CADDESİ, NO:143/A BAHÇELİEVLER / ÇANKAYA / ANKARA",
-      "phone": "03122129796",
-      "lat": 39.9198188781738,
-      "lon": 32.8233070373535
+      "address": "TUNALI HİLMİ CADDESİ, NO:70/5 KAVAKLIDERE MAHALLESİ, / ÇANKAYA / ANKARA",
+      "phone": "03124663394",
+      "lat": 39.907642364502,
+      "lon": 32.8612251281738
     },
     {
-      "name": "MALTEPE ECZANESİ",
-      "il": "Ankara",
-      "ilce": "ÇANKAYA",
-      "address": "MALTEPE MAHALLESİ, GMK BULVARI NO:77/A MALTEPE ÇANKAYA / ANKARA",
-      "phone": "03122315227",
-      "lat": 39.9293937683105,
-      "lon": 32.8455810546875
-    },
-    {
-      "name": "MİMOZA ECZANESİ",
-      "il": "Ankara",
-      "ilce": "ÇANKAYA",
-      "address": "SANCAK MAHALLESİ, TİFLİS CADDESİ, NO:31/A ÇANKAYA / ANKARA",
-      "phone": "03124420440",
-      "lat": 39.8731460571289,
-      "lon": 32.8641166687012
-    },
-    {
-      "name": "OLCAY ECZANESİ",
-      "il": "Ankara",
-      "ilce": "ÇANKAYA",
-      "address": "AYDINLAR MAHALLESİ, DİKMEN CADDESİ NO:280/A ÇANKAYA / ANKARA",
-      "phone": "03124822545",
-      "lat": 39.8778343200684,
-      "lon": 32.8368072509766
-    },
-    {
-      "name": "SAFİRTEPE ECZANESİ",
-      "il": "Ankara",
-      "ilce": "ÇANKAYA",
-      "address": "MUSTAFA KEMAL MAHALLESİ, DUMLUPINAR BULVARI NO:266/B-12 ÇANKAYA / ANKARA",
-      "phone": "03122853233",
-      "lat": 39.9092636108398,
-      "lon": 32.7556381225586
-    },
-    {
-      "name": "YENİ ÇARE ECZANESİ",
-      "il": "Ankara",
-      "ilce": "ÇANKAYA",
-      "address": "ERTUĞRUL GAZİ MAHALLESİ MÜNZEVİLER CADDESİ NO:22/E ÇANKAYA / ANKARA",
-      "phone": "03123639186",
-      "lat": 39.9255027770996,
-      "lon": 32.8823776245117
-    },
-    {
-      "name": "ARSLAN ECZANESİ",
+      "name": "BAŞAK ECZANESİ",
       "il": "Ankara",
       "ilce": "KEÇİÖREN",
-      "address": "AYVALI CADDESİ, NO:128/C-D AYVALI/ KEÇİÖREN / ANKARA",
-      "phone": "03123239333",
-      "lat": 39.9800415039063,
-      "lon": 32.8229484558105
+      "address": "19 MAYIS MAHALLESİ, YUNUS EMRE CADDESİ, NO:133/D İNCİRLİ/ KEÇİÖREN/ ANKARA",
+      "phone": "03123613400",
+      "lat": 39.9840698242188,
+      "lon": 32.8540420532227
     },
     {
-      "name": "GELİNCİK ECZANESİ",
+      "name": "GÜNİZ ECZANESİ",
       "il": "Ankara",
       "ilce": "KEÇİÖREN",
-      "address": "ATAPARK MAHALLESİ, AŞIK VEYSEL CADDESİ, NO:46/8 KEÇİÖREN ANKARA",
-      "phone": "03123789462",
-      "lat": 40.0056419372559,
-      "lon": 32.8463172912598
+      "address": "GENERAL DR.TEVFİK SAĞLAM CADDESİ, NO:7/A ETLİK KEÇİÖREN / ANKARA",
+      "phone": "03123210090",
+      "lat": 39.9691390991211,
+      "lon": 32.840950012207
     },
     {
-      "name": "GÖKKAYA ECZANESİ",
+      "name": "ŞAHSENEM ECZANESİ",
       "il": "Ankara",
       "ilce": "KEÇİÖREN",
-      "address": "KARARGAHTEPE MAHALLESİ, ATIŞ CADDESİ NO:109/D KEÇİÖREN / ANKARA",
-      "phone": "03123142567",
-      "lat": 39.9790649414063,
-      "lon": 32.8591117858887
+      "address": "ŞENLİK MAHALLESİ, KIZLARPINARI CADDESİ, BAYKARA SOKAK NO:4/B-C KEÇİÖREN / ANKARA",
+      "phone": "03123564213",
+      "lat": 39.9942321777344,
+      "lon": 32.873893737793
     },
     {
-      "name": "ŞANLI ECZANESİ",
+      "name": "ŞENBABA CAN ECZANESİ",
       "il": "Ankara",
       "ilce": "KEÇİÖREN",
-      "address": "ŞENLİK MAHALLESİ, KIZLARPINARI CADDESİ NO:141/C KEÇİÖREN / ANKARA",
-      "phone": "03123556957",
-      "lat": 39.9970169067383,
-      "lon": 32.8736915588379
+      "address": "UYANIŞ MAHALLESİ, 1082.SOKAK NO:17/A-B KEÇİÖREN / ANKARA",
+      "phone": "03123566636",
+      "lat": 40.004077911377,
+      "lon": 32.8719596862793
     },
     {
-      "name": "ECEM RAMİZ ECZANESİ",
+      "name": "ŞEYMA GÜNEŞ ECZANESİ",
+      "il": "Ankara",
+      "ilce": "KEÇİÖREN",
+      "address": "19 MAYIS MAHALLESİ, GÜNSAZAK CADDESİ, NO:101/A İNCİRLİ / KEÇİÖREN/ ANKARA",
+      "phone": "03123582837",
+      "lat": 40.0185050964355,
+      "lon": 32.8588943481445
+    },
+    {
+      "name": "AYSU ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "GÖZTEPE MAHALLESİ, NADİR AĞA SOKAK, 5-7EF",
-      "phone": "02163370919",
-      "lat": 40.9801483154297,
-      "lon": 29.066427230835
+      "address": "KOŞUYOLU MAHALLESİ KOŞUYOLU CADDESİ NO:NO:77/A",
+      "phone": "02163272777",
+      "lat": 41.0066146850586,
+      "lon": 29.0344562530518
     },
     {
-      "name": "FİKİRTEPE IHLAMUR ECZANESİ",
+      "name": "BOSTANCİ ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "FİKİRTEPE MAHALLESİ, VOLKAN SOKAK, 31-41A",
-      "phone": "02165517148",
-      "lat": 40.9905548095703,
-      "lon": 29.0564441680908
+      "address": "BOSTANCI MAHALLESİ, PROF. ALİ NİHAT TARLAN CADDESİ, 54/B",
+      "phone": "08506775616",
+      "lat": 40.9592628479004,
+      "lon": 29.0996017456055
     },
     {
-      "name": "GELİNCİK ECZANESİ",
+      "name": "ÇARŞİ ZİRHLİOĞLU ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "ERENKÖY MAHALLESİ ETHEMEFENDİ CADDESİ FIRIN SOKAK, 34",
-      "phone": "02163695292",
-      "lat": 40.9727630615234,
-      "lon": 29.0747680664063
+      "address": "OSMANAĞA MAHALLESİ, SÖĞÜTLÜÇEŞME CADDESİ, 52/A",
+      "phone": "02163489787",
+      "lat": 40.9908218383789,
+      "lon": 29.0268936157227
     },
     {
-      "name": "HASANPAŞA ECZANESİ",
+      "name": "GİZEM ECE ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "HASANPAŞA MAHALLESİ, KURBAĞALIDERE CADDESİ, 66/B",
-      "phone": "02163707525",
-      "lat": 40.9949150085449,
-      "lon": 29.0411376953125
+      "address": "SUADİYE MAHALLESİ, KAPTAN ARİF SOKAK, NO:27/A",
+      "phone": "05354585400",
+      "lat": 40.9665107727051,
+      "lon": 29.0813980102539
     },
     {
-      "name": "MAVİ ECZANESİ",
+      "name": "ÜLKÜ ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "CADDEBOSTAN MAHALLESİ, OPERATÖR CEMİL TOPUZLU CADDESİ, 109/A",
-      "phone": "02164784358",
-      "lat": 40.9651908874512,
-      "lon": 29.0627899169922
+      "address": "SAHRAYICEDİT MAHALLESİ, İNÖNÜ CADDESİ, 25/B",
+      "phone": "02163564964",
+      "lat": 40.9800567626953,
+      "lon": 29.0812206268311
     },
     {
-      "name": "NOVA ECZANESİ",
+      "name": "VATAN ECZANESİ",
       "il": "İstanbul",
       "ilce": "KADIKÖY",
-      "address": "SUADİYE MAHALLESİ HALAY SOKAK NO:12/B",
-      "phone": "02167660194",
-      "lat": 40.9635353088379,
-      "lon": 29.0885906219482
+      "address": "DUMLUPINAR MAHALLESİ, MEKTEP SOKAK, 16E",
+      "phone": "02165659671",
+      "lat": 40.9893226623535,
+      "lon": 29.0587921142578
     },
     {
-      "name": "SAHRAYİCEDİT ECZANESİ",
-      "il": "İstanbul",
-      "ilce": "KADIKÖY",
-      "address": "SAHRAYICEDİT MAHALLESİ, HAFIZ İMAM SOKAK, 1/1B",
-      "phone": "02163689222",
-      "lat": 40.9810409545898,
-      "lon": 29.0779094696045
-    },
-    {
-      "name": "ZEYTİN ECZANESİ",
-      "il": "İstanbul",
-      "ilce": "KADIKÖY",
-      "address": "RASİMPAŞA MAHALLESİ, MİSAKI MİLLİ SOKAK, 81B",
-      "phone": "02165414100",
-      "lat": 40.9933090209961,
-      "lon": 29.0289363861084
-    },
-    {
-      "name": "ABBASAĞA PARK ECZANESİ",
+      "name": "MELİS ECZANESİ",
       "il": "İstanbul",
       "ilce": "BEŞİKTAŞ",
-      "address": "CİHANNÜMA MAHALLESİ, ÇÖMEZLER SOKAK, 18/B/1",
-      "phone": "02122610090",
-      "lat": 41.0477905273438,
-      "lon": 29.0059986114502
+      "address": "GAYRETTEPE MAHALLESİ, YENER SOKAK, 2",
+      "phone": "02122727110",
+      "lat": 41.0634613037109,
+      "lon": 29.010498046875
     },
     {
-      "name": "İKBAL ECZANESİ",
+      "name": "ÖKE ECZANESİ",
       "il": "İstanbul",
       "ilce": "BEŞİKTAŞ",
-      "address": "KONAKLAR MAHALLESİ, ORG. İZZETTİN AKSALUR CADDESİ, 26 (31)",
-      "phone": "05451332393",
-      "lat": 41.0926551818848,
-      "lon": 29.0133724212646
+      "address": "LEVENT MAHALLESİ, NİSBETİYE CADDESİ, 3/A",
+      "phone": "02122696758",
+      "lat": 41.0747222900391,
+      "lon": 29.0162811279297
     },
     {
-      "name": "ÖZGE SELÇİK ECZANESİ",
+      "name": "YASEMİN ECZANESİ",
       "il": "İstanbul",
       "ilce": "BEŞİKTAŞ",
-      "address": "MECİDİYE MAHALLESİ, DEREBOYU CADDESİ, 155/A",
-      "phone": "02122596586",
-      "lat": 41.0530128479004,
-      "lon": 29.0233726501465
+      "address": "ORTAKÖY MAHALLESİ, DEREBOYU CADDESİ, 69/A",
+      "phone": "02122581589",
+      "lat": 41.050537109375,
+      "lon": 29.0249900817871
     }
   ]
 }
